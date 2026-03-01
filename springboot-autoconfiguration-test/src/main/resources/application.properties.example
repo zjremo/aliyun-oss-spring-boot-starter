@@ -1,0 +1,10 @@
+spring.application.name=springboot-autoconfiguration-test
+
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=100MB
+
+aliyun.oss.endpoint=
+aliyun.oss.bucketName=
+aliyun.oss.region=
+aliyun.oss.access-key-id=
+aliyun.oss.access-key-secret=
